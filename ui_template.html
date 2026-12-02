@@ -6,48 +6,48 @@ input::placeholder{color:#8a806f}
 #app{height:100vh;display:flex}
 #app.tabs{flex-direction:column}#app.rail{flex-direction:row}
 /* навигация */
-.tabs-bar{display:flex;background:#1b1814;border-bottom:1px solid rgba(0,0,0,.8);flex:none;overflow:hidden}
-.tab{display:flex;align-items:center;gap:10px;padding:8px 16px;border-right:1px solid rgba(0,0,0,.7);cursor:pointer;font:700 13px "Segoe UI";white-space:nowrap;color:#f3ece0}
+.tabs-bar{display:flex;background:#1b1814;border-bottom:3px solid #000;flex:none;overflow:hidden}
+.tab{display:flex;align-items:center;gap:10px;padding:8px 16px;border-right:3px solid #000;cursor:pointer;font:900 13px "Segoe UI";white-space:nowrap;color:#f3ece0}
 .tab img{width:36px;height:36px}
-.tab.sys{border-right:0;border-left:1px solid rgba(0,0,0,.7);padding:8px 12px}
+.tab.sys{border-right:0;border-left:3px solid #000;padding:8px 12px}
 .tab:hover{background:#2e2a22}
-.rail-bar{width:90px;flex:none;background:#1b1814;border-right:1px solid rgba(0,0,0,.7);padding:10px 0;display:flex;flex-direction:column;align-items:center;gap:8px}
-.rb{padding:4px;cursor:pointer;border:2px solid transparent}
+.rail-bar{width:90px;flex:none;background:#1b1814;border-right:3px solid #000;padding:10px 0;display:flex;flex-direction:column;align-items:center;gap:8px}
+.rb{padding:4px;cursor:pointer;border:3px solid transparent}
 .rb img{width:48px;height:48px;display:block}
 .sp{flex:1}
 /* шапка режима */
 .main{flex:1;display:flex;flex-direction:column;min-width:0;min-height:0}
-.plate{border-bottom:1px solid rgba(0,0,0,.7);padding:10px 16px 12px;color:#000;flex:none;box-shadow:inset 0 3px 0 rgba(255,255,255,.25),inset 0 -4px 0 rgba(0,0,0,.15)}
-.plate.flat{padding:14px 16px;font:900 24px "Segoe UI"}
-.ph{display:flex;align-items:center;gap:10px}
-.ph img{width:48px;height:48px}
-.ph h1{font:900 20px "Segoe UI";letter-spacing:-.5px}
-.ph p{font:600 11px "Segoe UI"}
+.plate{border-bottom:3px solid #000;padding:14px 20px 16px;color:#000;flex:none;box-shadow:inset 0 4px 0 rgba(255,255,255,.35),inset 0 -6px 0 rgba(0,0,0,.2)}
+.plate.flat{padding:16px 20px;font:900 24px "Segoe UI"}
+.ph{display:flex;align-items:center;gap:12px}
+.ph img{width:60px;height:60px}
+.ph h1{font:900 24px "Segoe UI";letter-spacing:-.5px}
+.ph p{font:700 12px "Segoe UI"}
 .acc{position:relative;z-index:20;flex:none}
-.accb{display:flex;align-items:center;gap:8px;cursor:pointer;border:2px solid rgba(0,0,0,.7);background:#14110e;box-shadow:2px 2px 0 rgba(0,0,0,.8);padding:3px 10px 3px 3px;color:#f3ece0}
+.accb{display:flex;align-items:center;gap:8px;cursor:pointer;border:3px solid #000;background:#14110e;box-shadow:3px 3px 0 #000;padding:3px 10px 3px 3px;color:#f3ece0}
 .av{width:30px;height:30px;border:2px solid #000;display:grid;place-items:center;font:900 13px "Segoe UI";color:#000;background:#6b6252}
-.accb span{font:800 12px "Segoe UI";white-space:nowrap}
-.pop{position:absolute;right:0;top:calc(100% + 8px);width:230px;background:#26211c;border:1px solid rgba(0,0,0,.8);box-shadow:4px 4px 0 rgba(0,0,0,.8);color:#f3ece0}
+.accb span{font:900 12px "Segoe UI";white-space:nowrap}
+.pop{position:absolute;right:0;top:calc(100% + 8px);width:230px;background:#26211c;border:3px solid #000;box-shadow:6px 6px 0 #000;color:#f3ece0}
 .pop p{padding:12px 12px 0;font:600 12px "Segoe UI";color:#a99f8e;line-height:1.4}
 .pop .btn{margin:10px 12px 12px}
 /* командная строка */
-.cmdw{position:relative;margin-top:10px;z-index:10}
-.cmd{display:flex;border:2px solid rgba(0,0,0,.85);background:#14110e;box-shadow:3px 3px 0 rgba(0,0,0,.8);color:#f3ece0}
-.segs{display:flex;border-right:1px solid rgba(0,0,0,.7);flex:none}
-.segs div{padding:11px 14px;cursor:pointer;font:700 12px "Segoe UI";background:#14110e;color:#a99f8e}
+.cmdw{position:relative;margin-top:14px;z-index:10}
+.cmd{display:flex;border:3px solid #000;background:#14110e;box-shadow:5px 5px 0 #000;color:#f3ece0}
+.segs{display:flex;border-right:3px solid #000;flex:none}
+.segs div{padding:11px 14px;cursor:pointer;font:900 12px "Segoe UI";background:#14110e;color:#a99f8e}
 .segs div.on{background:#f3ece0;color:#000}
 .cmd input{flex:1;min-width:0;background:none;border:0;outline:0;color:#f3ece0;padding:0 14px;font:700 14px "Segoe UI";user-select:text}
-.cb{display:grid;place-items:center;border-left:1px solid rgba(0,0,0,.7);cursor:pointer}
+.cb{display:grid;place-items:center;border-left:3px solid #000;cursor:pointer}
 .cb.hist{width:44px}.cb.hist.on{background:#ffc83d;color:#000}
-.cb.paste{padding:11px 14px;font:800 12px "Segoe UI";background:#f3ece0;color:#000}
+.cb.paste{padding:11px 14px;font:900 12px "Segoe UI";background:#f3ece0;color:#000}
 .cb.go{padding:11px 18px;font:900 13px "Segoe UI";background:#000;color:#f3ece0;white-space:nowrap;flex:none;border-left:0}
 .cb:hover,.segs div:hover{filter:brightness(1.12)}
-.hd{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#26211c;border:1px solid rgba(0,0,0,.85);box-shadow:4px 4px 0 rgba(0,0,0,.8);color:#f3ece0;max-height:260px;overflow:auto}
-.hd .h{display:flex;padding:8px 12px;background:#1b1814;border-bottom:1px solid rgba(0,0,0,.7);font:900 11px "Segoe UI";letter-spacing:1px}
+.hd{position:absolute;left:0;right:0;top:calc(100% + 6px);background:#26211c;border:3px solid #000;box-shadow:6px 6px 0 #000;color:#f3ece0;max-height:260px;overflow:auto}
+.hd .h{display:flex;padding:8px 12px;background:#1b1814;border-bottom:3px solid #000;font:900 11px "Segoe UI";letter-spacing:1px}
 .hd .h u{color:#a99f8e;cursor:pointer;text-underline-offset:3px;font-weight:700}
-.hi{display:flex;align-items:center;gap:8px;padding:7px 12px;border-bottom:1px solid rgba(255,255,255,.1);cursor:pointer}
+.hi{display:flex;align-items:center;gap:10px;padding:8px 12px;border-bottom:3px dashed rgba(255,255,255,.12);cursor:pointer}
 .hi:hover{background:#2e2a22}
-.th{background:#14110e center/cover;border:1px solid rgba(0,0,0,.6);flex:none}
+.th{background:#14110e center/cover;border:2px solid #000;flex:none}
 .hi .m{flex:1;min-width:0}.hi b{display:block;font:800 13px "Segoe UI";white-space:nowrap;overflow:hidden;text-overflow:ellipsis}.hi small{font:700 11px "Segoe UI";color:#a99f8e}
 .mini{padding:4px 10px;background:#f3ece0;color:#000;border:2px solid #000;font:900 11px "Segoe UI"}
 .mini.dk{background:#14110e;color:#f3ece0;padding:4px 8px}
@@ -55,15 +55,15 @@ input::placeholder{color:#8a806f}
 .chip{background:#000;padding:3px 9px}
 .chip.act{cursor:pointer;color:#f3ece0}
 /* контент */
-.body{flex:1;min-height:0;overflow:auto;padding:12px 16px 14px;display:flex;flex-direction:column;gap:14px}
+.body{flex:1;min-height:0;overflow:auto;padding:14px 20px 16px;display:flex;flex-direction:column;gap:16px}
 .lab{font:900 11px "Segoe UI";letter-spacing:1px;color:#a99f8e;margin-bottom:8px}
 .quick{display:flex;flex-wrap:wrap;align-items:center;gap:8px}
 .quick .lab{margin:0 4px 0 0;white-space:nowrap}
-.qb{padding:6px 12px;background:#1b1814;border:2px solid rgba(0,0,0,.8);box-shadow:2px 2px 0 rgba(0,0,0,.8);font:800 12px "Segoe UI";white-space:nowrap;cursor:pointer;color:#f3ece0}
+.qb{padding:6px 12px;background:#1b1814;border:3px solid #000;box-shadow:3px 3px 0 #000;font:800 12px "Segoe UI";white-space:nowrap;cursor:pointer;color:#f3ece0}
 .qb:hover,.btn:hover,.card .acts div:hover{transform:translate(-1px,-1px)}
 .qb:active,.btn:active{transform:translate(3px,3px);box-shadow:none}
-.pv{display:flex;background:#3a342c;border:1px solid rgba(0,0,0,.7);box-shadow:2px 2px 0 rgba(0,0,0,.7)}
-.pv .im{flex:none;background:#14110e center/cover;border-right:1px solid rgba(0,0,0,.6)}
+.pv{display:flex;background:#3a342c;border:3px solid #000;box-shadow:5px 5px 0 #000}
+.pv .im{flex:none;background:#14110e center/cover;border-right:3px solid #000}
 .pv .tx{flex:1;min-width:0;padding:10px 12px;display:flex;flex-direction:column;justify-content:space-between;gap:8px}
 .pv b{font:800 14px "Segoe UI";line-height:1.3;display:block}.pv small{font:700 12px "Segoe UI";color:#a99f8e;display:block;margin-top:3px}
 .acts{display:flex;gap:8px}
@@ -72,8 +72,8 @@ input::placeholder{color:#8a806f}
 .btn.fv{background:#14110e;color:#f3ece0;padding:6px 10px}.btn.fv.on{background:#ffc83d;color:#000}
 .prog{position:absolute;left:0;right:0;bottom:0;height:6px;background:#000}.prog i{display:block;height:100%}
 .grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(168px,1fr));gap:14px}
-.card{background:#3a342c;border:1px solid rgba(0,0,0,.7);box-shadow:2px 2px 0 rgba(0,0,0,.6);display:flex;flex-direction:column}
-.card .im{height:96px;background:#14110e center/cover;border-bottom:1px solid rgba(0,0,0,.6);position:relative}
+.card{background:#3a342c;border:3px solid #000;box-shadow:4px 4px 0 #000;display:flex;flex-direction:column}
+.card .im{height:96px;background:#14110e center/cover;border-bottom:3px solid #000;position:relative}
 .card .ibw{position:absolute;right:6px;top:6px;display:flex;gap:4px}
 .ib{width:26px;height:26px;display:grid;place-items:center;cursor:pointer;border:2px solid #000;background:#14110e;color:#f3ece0;box-shadow:2px 2px 0 #000;font:900 12px "Segoe UI"}
 .ib:hover{transform:translate(-1px,-1px)}.ib.on{background:#ffc83d;color:#000}
@@ -82,37 +82,37 @@ input::placeholder{color:#8a806f}
 .card .im span{position:absolute;left:6px;top:6px;background:#000;font:800 10px "Segoe UI";padding:2px 6px}
 .card .t{padding:8px 10px;flex:1;font:800 13px "Segoe UI";line-height:1.3;word-break:break-word}
 .card .t small{display:block;font:700 11px "Segoe UI";color:#a99f8e;margin-top:3px}
-.card .acts{display:flex;gap:0;border-top:1px solid rgba(0,0,0,.6)}
-.card .acts div{padding:7px 10px;cursor:pointer;font:800 11px "Segoe UI";text-align:center}
+.card .acts{display:flex;gap:0;border-top:3px solid #000}
+.card .acts div{padding:7px 10px;cursor:pointer;font:900 11px "Segoe UI";text-align:center}
 .card .acts .p{flex:1;background:#f3ece0;color:#000}
-.card .acts .f{border-left:1px solid rgba(0,0,0,.6);background:#14110e}.card .acts .f.on{background:#ffc83d;color:#000}
-.empty{border:1px dashed rgba(107,98,82,.8);padding:28px;text-align:center;font:800 13px "Segoe UI";color:#a99f8e}
+.card .acts .f{border-left:3px solid #000;background:#14110e}.card .acts .f.on{background:#ffc83d;color:#000}
+.empty{border:3px dashed #6b6252;padding:28px;text-align:center;font:800 13px "Segoe UI";color:#a99f8e}
 .feeds{display:grid;grid-template-columns:1fr 1fr;gap:10px}
-.feed{padding:10px 12px;cursor:pointer;background:#1b1814;border:1px solid rgba(0,0,0,.7);box-shadow:2px 2px 0 rgba(0,0,0,.7)}
+.feed{padding:10px 12px;cursor:pointer;background:#1b1814;border:3px solid #000;box-shadow:3px 3px 0 #000}
 .feed b{display:block;font:900 13px "Segoe UI"}.feed small{font:600 11px "Segoe UI";color:#a99f8e}
 .feed:hover{transform:translate(-1px,-1px)}
 /* настройки */
-.scard{background:#3a342c;border:1px solid rgba(0,0,0,.7);box-shadow:2px 2px 0 rgba(0,0,0,.6);padding:4px 16px}
+.scard{background:#3a342c;border:3px solid #000;box-shadow:5px 5px 0 #000;padding:4px 16px}
 .scard.p14{padding:14px 16px}
 .sh{font:900 12px "Segoe UI";letter-spacing:1.2px;color:#b4b4ff;margin-bottom:10px}
 .opts{display:grid;grid-template-columns:1fr 1fr;gap:12px}
-.opt{cursor:pointer;border:2px solid rgba(0,0,0,.7);padding:10px;background:#26211c;box-shadow:2px 2px 0 rgba(0,0,0,.7)}
+.opt{cursor:pointer;border:3px solid #000;padding:10px;background:#26211c;box-shadow:3px 3px 0 #000}
 .opt.on{background:#b4b4ff;color:#000}
-.opt .mk{height:46px;border:2px solid rgba(0,0,0,.7);background:#26211c;display:flex}
+.opt .mk{height:46px;border:3px solid #000;background:#26211c;display:flex}
 .opt .mk.c{flex-direction:column}
 .opt .mk i{background:#1b1814;border:0 solid #000}
 .opt b{display:block;font:900 13px "Segoe UI";margin-top:8px}.opt small{font:600 11px "Segoe UI"}
-.srow{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;border-bottom:1px solid rgba(255,255,255,.1)}
+.srow{display:flex;align-items:center;gap:12px;padding:12px 0;cursor:pointer;border-bottom:3px dashed rgba(255,255,255,.14)}
 .srow:last-child{border-bottom:0}
 .srow .x{flex:1}.srow b{display:block;font:800 14px "Segoe UI"}.srow small{display:block;font:600 12px "Segoe UI";color:#a99f8e}
-.tg{width:48px;height:28px;border:2px solid rgba(0,0,0,.7);background:#14110e;position:relative;flex:none}
-.tg i{position:absolute;top:2px;left:2px;width:14px;height:14px;background:#f3ece0;border:2px solid rgba(0,0,0,.7);content:"";box-sizing:content-box}
+.tg{width:48px;height:28px;border:3px solid #000;background:#14110e;position:relative;flex:none}
+.tg i{position:absolute;top:2px;left:2px;width:14px;height:14px;background:#f3ece0;border:3px solid #000;content:"";box-sizing:content-box}
 .tg.on{background:var(--ac,#b4b4ff)}.tg.on i{left:20px}
-.sg{display:flex;border:2px solid rgba(0,0,0,.8);box-shadow:2px 2px 0 rgba(0,0,0,.7)}
-.sg div{padding:5px 12px;cursor:pointer;background:#3a342c;border-right:1px solid rgba(0,0,0,.6);font:800 11px "Segoe UI";white-space:nowrap}
+.sg{display:flex;border:3px solid #000;box-shadow:3px 3px 0 #000}
+.sg div{padding:5px 12px;cursor:pointer;background:#3a342c;border-right:3px solid #000;font:800 11px "Segoe UI";white-space:nowrap}
 .sg div:last-child{border-right:0}.sg div.on{background:var(--ac,#b4b4ff);color:#000}
 .note{font:600 12px "Segoe UI";color:#a99f8e;line-height:1.5}
-::-webkit-scrollbar{width:6px;background:#1b1814}::-webkit-scrollbar-thumb{background:#3a342c;border:1px solid rgba(0,0,0,.5)}
+::-webkit-scrollbar{width:10px;background:#1b1814}::-webkit-scrollbar-thumb{background:#3a342c;border:2px solid #000}
 </style></head><body><div id="app"></div>
 <script>
 const ICONS=__ICONS__;
@@ -237,7 +237,7 @@ const recs=p=>S.history.filter(h=>p.plat.includes(h.platform)).sort((a,b)=>(!!b.
 function histPop(p){
  const r=recs(p).slice(0,8);
  return `<div class="hd"><div class="h"><span>НЕДАВНО ОТКРЫТЫЕ</span><span class="sp"></span><u data-act="clr">Очистить</u></div>
- ${r.length?r.map(h=>`<div class="hi" data-play="${esc(h.url)}"><div class="th" style="width:${p.vertical?22:48}px;height:${p.vertical?36:28}px;${thumbOf(h)}"></div><div class="m"><b>${esc(h.title)}</b><small>${esc(h.platform)}</small></div>${h.pinned?`<div class="mini dk" data-pin="${esc(h.url)}" title="Открепить" style="background:#ffc83d;color:#000">📌</div>`:`<div class="mini dk" data-pin="${esc(h.url)}" title="Закрепить" style="opacity:.5">📌</div>`}<div class="mini dk" data-rm="${esc(h.url)}" title="Удалить">✕</div></div>`).join(''):'<div class="hi" style="cursor:default"><div class="m"><small>Пока пусто</small></div></div>'}</div>`;
+ ${r.length?r.map(h=>`<div class="hi" data-play="${esc(h.url)}"><div class="th" style="width:${p.vertical?22:48}px;height:${p.vertical?36:28}px;${thumbOf(h)}"></div><div class="m"><b>${esc(h.title)}</b><small>${esc(h.platform)}</small></div><div class="mini">▶</div><div class="mini dk ${h.pinned?'pn':''}" data-pin="${esc(h.url)}" title="${h.pinned?'Открепить':'Закрепить'}" style="${h.pinned?'background:#ffc83d;color:#000':''}">📌</div><div class="mini dk" data-rm="${esc(h.url)}" title="Удалить из истории">✕</div></div>`).join(''):'<div class="hi" style="cursor:default"><div class="m"><small>Пока пусто</small></div></div>'}</div>`;
 }
 function status(p){
  const m=curMode(),t=q.trim();
@@ -297,7 +297,7 @@ function platform(id){
  if(id==='ot'&&!showPv)body+=`<div class="note">MP4, WEBM, MKV, MOV по прямой ссылке откроются в плеере. Для файла с компьютера пока нет выбора файла — используйте ссылку.</div>`;
  if(!srRes&&!showPv&&!srPv)body+=contBlock(p,id);
  const r=recs(p).slice(0,6);
- if(!srRes)body+=`<div style="border-top:1px solid rgba(255,255,255,.1);padding-top:12px"><div class="lab">НЕДАВНО ОТКРЫТЫЕ</div>${r.length?cards(r,false):'<div class="empty">Пока ничего не открывали.</div>'}</div>`;
+ if(!srRes)body+=`<div style="border-top:3px dashed rgba(255,255,255,.14);padding-top:14px"><div class="lab">НЕДАВНО ОТКРЫТЫЕ</div>${r.length?cards(r,false):'<div class="empty">Пока ничего не открывали.</div>'}</div>`;
  return `<div class="plate" style="background:${p.c}"><div class="ph">${img(p.ic,60)}<div style="flex:1;min-width:0"><h1>${p.n}</h1><p>${p.lead[m]}</p></div>${acc(p)}</div>
  <div class="cmdw"><div class="cmd"><div class="segs"><div class="${m==='link'?'on':''}" data-act="mlink">${p.seg}</div><div class="${m==='search'?'on':''}" data-act="msearch">ПОИСК</div></div>
  <input id="q" value="${esc(q)}" placeholder="${esc(p.ph[m])}" autocomplete="off" spellcheck="false">
